@@ -3,7 +3,7 @@
 > 基于 Android 经典 NotePad 示例扩展的本地记事本应用  
 > Java · Material 3 · ContentProvider + SQLite · Gradle
 
-![笔记列表](docs/screenshots/01_home_list.png)
+![笔记列表](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/01_home_list.png)
 
 ## 一、项目简介
 
@@ -38,21 +38,21 @@
 列表卡片左侧用分类颜色竖条区分，底部显示分类标签与相对时间。时间戳规则：1 分钟内“刚刚”，
 1 小时内“x 分钟前”，当天“今天 HH:mm”，昨天“昨天 HH:mm”，今年内“M月d日 HH:mm”，更早显示年份。
 
-![笔记列表](docs/screenshots/01_home_list.png)
+![笔记列表](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/01_home_list.png)
 
 ### 3.2 标题或内容搜索
 
 搜索框输入即触发查询，同时匹配标题与正文，文本框右侧提供一键清除；无结果时显示空状态提示。
 
-| 按内容搜索“时间戳” | 按标题搜索“周会” |
+| 按内容搜索“跑步” | 按标题搜索“采购” |
 | --- | --- |
-| ![内容搜索](docs/screenshots/02_search_content.png) | ![标题搜索](docs/screenshots/03_search_title.png) |
+| ![内容搜索](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/02_search_content.png) | ![标题搜索](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/03_search_title.png) |
 
 ### 3.3 笔记分类
 
 五类笔记用不同颜色标识，列表顶部 Chip 可切换分类；编辑页可选择分类，分类会随笔记一起保存。
 
-![分类筛选](docs/screenshots/04_category_filter.png)
+![分类筛选](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/04_category_filter.png)
 
 ### 3.4 排序与偏好设置
 
@@ -61,7 +61,7 @@
 
 | 列表排序菜单 | 设置页 |
 | --- | --- |
-| ![排序菜单](docs/screenshots/05_sort_menu.png) | ![设置页](docs/screenshots/08_settings.png) |
+| ![排序菜单](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/05_sort_menu.png) | ![设置页](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/08_settings.png) |
 
 ### 3.5 夜间模式（重点扩展）
 
@@ -72,14 +72,14 @@
 
 | 夜间模式开关 | 夜间模式下的笔记列表 |
 | --- | --- |
-| ![夜间模式设置](docs/screenshots/12_dark_settings.png) | ![夜间模式列表](docs/screenshots/10_dark_mode.png) |
+| ![夜间模式设置](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/12_dark_settings.png) | ![夜间模式列表](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/10_dark_mode.png) |
 
 ### 3.6 导出与分享
 
 导出全部笔记为 UTF-8 编码的 TXT 文件，Android 10+ 通过 MediaStore 写入“下载/NotePad”目录，
 无需存储权限；导出完成对话框显示条数与保存位置，并可直接分享文本。列表长按菜单可分享或删除单条笔记。
 
-![导出](docs/screenshots/11_export.png)
+![导出](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/11_export.png)
 
 ### 3.7 编辑、自动保存与删除
 
@@ -88,7 +88,7 @@
 
 | 编辑已有笔记 | 新建笔记 |
 | --- | --- |
-| ![编辑](docs/screenshots/06_editor.png) | ![新建](docs/screenshots/07_new_note.png) |
+| ![编辑](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/06_editor.png) | ![新建](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/07_new_note.png) |
 
 ## 四、技术实现
 
@@ -97,7 +97,7 @@
 界面层（Activity / Adapter）→ 数据访问层（NoteRepository / ContentResolver）→
 ContentProvider（NotePadProvider）→ SQLite（notepad.db）；工具类负责时间、分类、偏好与导出。
 
-![架构](docs/screenshots/00_architecture.png)
+![架构](https://raw.githubusercontent.com/3177480859-png/Android-Middle/main/NotePadLite/docs/screenshots/00_architecture.png)
 
 ### 4.2 数据存储
 
